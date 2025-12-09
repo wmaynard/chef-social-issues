@@ -1,16 +1,16 @@
-# Chef Social - Public Issue Tracker
+# ThymeOut - Public Issue Tracker
 
-Welcome to the public issue tracker for the Chef Social application ("Cheffy"). This repository is the designated place for our community to report bugs, suggest features, and track the status of known issues.
+Welcome to the public issue tracker for the chef-social application ("ThymeOut"). This repository is the designated place for our community to report bugs, suggest features, and track the status of known issues.
 
 ## About This Repository
 
-The main codebase for Chef Social is currently private while it is under active development. However, we believe in transparency and want to provide a public forum for our users to contribute by reporting problems and suggesting improvements. This repository serves as that public-facing hub.
+The main codebase for ThymeOut is currently private while it is under active development. However, we believe in transparency and want to provide a public forum for our users to contribute by reporting problems and suggesting improvements. This repository serves as that public-facing hub.
 
 ## How to Report an Issue
 
-Before submitting a new issue, please **[search existing issues](https://github.com/wmaynard/chef-social-issues/issues)** to see if your problem has already been reported.
+Before submitting a new issue, please **[search existing issues](https://github.com/wmaynard/thymeout-issues/issues)** to see if your problem has already been reported.
 
-If you can't find an existing issue that describes your problem, please **[create a new issue](https://github.com/wmaynard/chef-social-issues/issues/new/choose)**.
+If you can't find an existing issue that describes your problem, please **[create a new issue](https://github.com/wmaynard/thymeout-issues/issues/new/choose)**.
 
 When reporting a bug, please include the following details to help us resolve it as quickly as possible:
 
@@ -22,8 +22,8 @@ When reporting a bug, please include the following details to help us resolve it
 
 ## Feature Requests
 
-We'd love to hear your ideas for improving Cheffy! Please use the "Feature Request" template when submitting your ideas.
+We'd love to hear your ideas for improving ThymeOut! Please use the "Feature Request" template when submitting your ideas.
 
 ---
 
-Thank you for helping us make Cheffy better for everyone!
+Thank you for helping us make ThymeOut better for everyone!
